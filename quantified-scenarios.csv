@@ -1,0 +1,4 @@
+ranked_action,observed_finding,scenario_assumption,estimated_profit_uplift
+1. Office pricing discipline,"Office is the lowest-margin category among non-returned, priced records (33.68%).",Test a 2% price increase on Office items; assume unit volume and unit cost stay unchanged.,3546.4
+2. Reduce Electronics returns,Electronics has the highest return rate among priced records (14/131 = 10.69%).,Reduce Electronics returned records by 25%; assume avoided returns retain the returned records' average contribution (sales less unit cost).,2268.09
+3. Accessories procurement,Accessories has the second-lowest non-returned margin (34.27%).,"Negotiate a 2% reduction in Accessories unit costs; assume volume, selling price and product quality remain unchanged.",2068.01
